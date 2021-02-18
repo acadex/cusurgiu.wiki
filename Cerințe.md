@@ -106,3 +106,14 @@ obiectivbr.ro
 √ lipsa diacriticelor
 
 Exemplu: **Inceputul** anilor ’80. O **perioada** de stagnare pentru literatura SF. Chiar si formele initial inovatoare ale Noului Val s-au strepezit, s-au banalizat, au devenit la rindul lor clisee.
+
+Exemplul 7
+
+X X X X O
+
+pressone.ro
+
+√ abateri complexe de la normă (vezi Gramatica Limbii Române)
+
+Exemplu:  „a trecut exact o lună **de când [...] ar fi trebuit să se fi terminat**”
+
