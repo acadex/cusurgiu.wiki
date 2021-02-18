@@ -12,4 +12,6 @@
 
 7. Publicațiile ar trebui să aibă acces la raportări, dar asta nu ar trebui să influențeze clasamentul (ce voturi s-au dat sunt bun date chiar dacă articolele sunt corectate). Pe de altă parte, mă gândesc că publicația nu trebuie să aibă acces la numărul total de voturi, cel puțin la început, fiindcă dacă sunt puține voturi demersul nostru nu va fi luat în serios.
 
+Pornind de la scopul inițial de a îmbunătăți calitatea articolelor, ar mai fi necesar un mecanism de abonare a ziarelor și/sau a fiecărui jurnalist în parte la aceste raportări. Ei pot fie să-și creeze un cont, fie, ca să ceară zero efort din partea lor, să îi contacteze cineva din partea aplicației și să le ceară permisiunea să le adauge în sistem adresa de e-mail. Apoi pot primi notificări despre greșelile raportate (odată ce acestea sînt acceptate de un moderator în sistem).
+
 8. Procesul trebuie simplificat, într-adevăr, la maximum.
