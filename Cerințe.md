@@ -107,7 +107,7 @@ obiectivbr.ro
 
 Exemplu: **Inceputul** anilor ’80. O **perioada** de stagnare pentru literatura SF. Chiar si formele initial inovatoare ale Noului Val s-au strepezit, s-au banalizat, au devenit la rindul lor clisee.
 
-Exemplul 7
+**Exemplul 7**
 
 X X X X O
 
