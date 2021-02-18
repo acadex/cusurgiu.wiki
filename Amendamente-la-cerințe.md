@@ -8,4 +8,8 @@
 
 5. Nume disponibile de domeniu propuse de Cătălin: pefaza.eu, vigilenta.ro, chiar cusurgiu.ro.
 
-6. Variantă paralelă a aplicației printr-o aplicație în browser.
+6. Variantă paralelă a aplicației printr-o extensie în browser.
+
+7. Publicațiile ar trebui să aibă acces la raportări, dar asta nu ar trebui să influențeze clasamentul (ce voturi s-au dat sunt bun date chiar dacă articolele sunt corectate). Pe de altă parte, mă gândesc că publicația nu trebuie să aibă acces la numărul total de voturi, cel puțin la început, fiindcă dacă sunt puține voturi demersul nostru nu va fi luat în serios.
+
+8. Procesul trebuie simplificat, într-adevăr, la maximum.
