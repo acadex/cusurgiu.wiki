@@ -1,6 +1,4 @@
-1. Paginile web pot fi corectate între timp.
-
-De aceea e bine să păstrăm textul inițial, sau un print screen al pagini reclamate. Păstrarea va avea loc pe parcursul unei etape de monitorizare (nu mai mult de un an). Păstrarea textului nu este foarte importantă. Chiar dacă unele pot fi folosite pentru studii, caracterul volatil al textelor din online este asumată de cercetători. Textele nu vor fi ținute în baza noastră de date decât, pe o perioadă limitată, ca dovadă pentru rezultatul statisticii.
+1. Paginile web pot fi corectate între timp. De aceea e bine să păstrăm textul inițial, sau un print screen al pagini reclamate. Păstrarea va avea loc pe parcursul unei etape de monitorizare (nu mai mult de un an). Păstrarea textului nu este foarte importantă. Chiar dacă unele pot fi folosite pentru studii, caracterul volatil al textelor din online este asumată de cercetători. Textele nu vor fi ținute în baza noastră de date decât, pe o perioadă limitată, ca dovadă pentru rezultatul statisticii.
 
 2.  Statistica trebuie făcută pentru o publicație în totalitatea ei, pentru a nu dispersa rezultatele. De pildă, sub protv.ro apar stirileprotv.ro, procinema.protv.ro, incont.stirileprotv.ro, foodstory.stirileprotv.ro etc. Acest lucru ar impune gruparea cumva a URL-urilor votate.
 
