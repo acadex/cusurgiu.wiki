@@ -11,10 +11,12 @@ Aplicația va presupune, în principal:
 Pagina web ar avea următorul conținut:
 1.	5 stele de vot (ca la produsele comerciale). 
 Obs. Greșelile pot fi mai multe decât cele exemplificate, iar asta se va reflecta în acest vot.
-2.	Câmp de căutare într-o listă de publicații, cu posibilitatea de adăugare a altor titluri de publicații.
-3.	Titlu de articol din publicația selectată (sau câteva cuvinte de identificare a articolului).
-4.	Tipuri de greșeli care pot fi bifate de utilizator, în regim multiplu,  și un câmp în care pot da unul sau mai multe exemple din articolul respectiv.
-5.	Submit – cu posibilitatea de întoarcere la pagina de vot pentru a vota alt articol.
+2.	Câmp de căutare într-o listă de publicații, cu posibilitatea de adăugare a altor titluri de publicații??? - vezi amendamentul 2.
+3.	URL-ul articolului.
+4.	Tipuri de greșeli care pot fi bifate de utilizator, în regim multiplu, și un câmp în care pot da unul sau mai multe exemple din articolul respectiv.
+4.	Tipuri de greșeli care pot fi bifate de utilizator, în regim multiplu. 
+5.	Un câmp în care utilizatorul poate da unul sau mai multe exemple din articolul respectiv -- îngroșând greșelile.
+6.	Submit – cu posibilitatea de întoarcere la pagina de vot pentru a vota alt articol.
 
 Tipuri de greșeli:
 * dezacord între subiect și predicat
@@ -24,7 +26,7 @@ Tipuri de greșeli:
 * lipsa diacriticelor sau inconsecvența folosirii lor
 * diacritice neactualizate
 * terminologie inaccesibilă (? – poate mai bine nu)
-* greșeli gramaticale 
+* abateri complexe de la normă (vezi Gramatica Limbii Române) 
 * alte tipuri
 
 NB 
