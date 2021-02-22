@@ -39,8 +39,12 @@ La început poate lipsi, drepturile se pot da direct în baza de date.
 
 # Cazuri de uz
 
-## adăugarea unor noi erori în listă;
-## administrare: validarea intrărilor nevalidate + adăugare de comentarii (inclusiv detectarea falselor greșeli);
-## administrare IT: gestionare utilizatori, gestionare greșeli șamd;
-## vizualizare/filtrare listă;
+## adăugarea 
+adăugarea unor (noi) erori în listă;
+## administrarea lingvistului
+validarea intrărilor nevalidate + adăugare de comentarii (inclusiv detectarea falselor greșeli);
+## administrare IT
+gestionare utilizatori, gestionare greșeli șamd;
+## vizualizare
+prezentarea listei + filtrare listă;
 
